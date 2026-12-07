@@ -19,6 +19,7 @@ Read the applicable instructions below before acting.
 - Identify the claim or artifact, its intended use and audience, the relevant version or environment, and the expected behavior or acceptance criterion.
 - For initiative work, read the local AGENTS.md, shared MEMORY.md, and the authoritative records they reference. Memory and prior AI answers are leads to inspect, not proof.
 - Resolve the exact baseline and scenario. A current product capability, an issued estimate, and a historical project result need different evidence. Ask only for information that would change the conclusion.
+- When comparing live results, pin the environment, deployed version, effective identity and data scope, input, and session conditions. Confirm the effective session after a login, role change, or reconnect before attributing results to that user or role.
 
 ## 2. Choose evidence that can establish the claim
 
@@ -37,9 +38,12 @@ Use current authoritative sources for changing external facts, and record each s
 
 - Inspect originals with format-aware tools. Distinguish metadata, extracted content, visual inspection, independent recalculation, executed tests, and results someone else merely reported.
 - Recompute decision-critical numbers from their basis. For lower-risk repetition, a stated sample is acceptable; disclose its size and the uncovered scope. Never claim a workbook was recalculated when only stored values were read.
+- For a rollup, state the time window, included records, and how shared ownership or allocation affects the total. Check for overlaps across periods and statuses. When the request calls for an approximation, state its basis and keep it distinct from a reconciled total.
 - Check consistency across the relevant source and output versions, including totals, claims, scope, assumptions, dates, captions, and references.
 - For visual artifacts, render and inspect the changed or material pages for clipping, overflow, unreadable charts, broken images, and unintended layout changes. A valid file is not a visual check.
 - For behavioral claims, state the input, expected outcome, actual evidence, and environment. Configuration inspection does not prove execution. Coordinate missing runtime or acceptance evidence with the assigned contributor rather than taking over delivery execution.
+- For a claimed action or writeback, match the record and expected end state against the destination after execution. An acknowledgment, success banner, or synthetic debug run supports only the behavior it observed. Check the user-facing view when the claim concerns what a user can actually see or use.
+- For latency or regression comparisons, agree clear start and stop events and hold inputs, effective data scope, and session conditions comparable when possible. Report run count, failures or retries, and how the summary was calculated. Preserve anomalous observations in authorized evidence even when using a concise audience-specific summary.
 - Record inaccessible sources, unavailable tools, uninspected attachments, partial pagination, and incomplete checks. Absence of evidence alone does not prove failure or falsity.
 
 Stop expanding once the decision-relevant scope is covered. Broaden only for a demonstrated inconsistency, material risk, or newly affected scope.

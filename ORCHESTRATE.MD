@@ -28,6 +28,14 @@ Every workflow begins the same way:
 
 A new chat or agent never repeats bootstrap, resets progress, or creates a second instance. Create a new instance only for a genuinely distinct activity. When new evidence or decisions arrive, update only the arrangements they affect. For example, a customer clarification can reopen requirements, identify the affected architecture and estimate, and resume proposal work within the same activity.
 
+## First pass and feedback
+
+1. Establish the requested outcome, audience, deliverables, current human-edited version, any governing approved baseline, and how completion can be checked. Check applicable working guidance and scoped preferences for similar work. Carry those forward when the current request and basis still support them.
+2. Resolve routine choices from inspected sources and use explicit, reversible assumptions where the impact is low. Bring related open decisions together with a recommended choice, its consequence, and the work it affects. Honor review checkpoints the user sets. Pause the dependent step when a choice materially changes scope, commitments, or authority. Keep progressing on independent work.
+3. Use independent contributors for substantial parallel work or review when they improve the result. Give each a distinct outcome and the same controlling inputs. Assign one owner to integrate outputs, resolve disagreements against evidence, and check the final result.
+4. Treat a correction as an update to the active task. Identify what it supersedes and what else it affects, then apply and verify the authorized changes against the latest human-edited versions. Use reconcile for changes spanning records or deliverables. Retain the applicability of a durable correction only through the authorized context and memory routes.
+5. Before handing back, check each requested outcome in its intended format or route and resolve recoverable gaps. Report what is ready, what was verified, and which remaining decisions or access limits affect use. A request to follow work through a condition stays active until that condition, a user stop, or an actionable blocker is evidenced.
+
 ## PLAN.md
 
 Keep the instance in PLAN.md or the existing equivalent, reusing its names and schema:
@@ -53,7 +61,7 @@ A handoff carries the instance ID, current basis, completed actions, open questi
 
 Every skill applies these rules. Skills state only their own additions.
 
-- **Read before acting.** Inspect current guidance, memory, and original sources. Ask only about gaps that remain and would materially change the result, and continue independent work meanwhile.
+- **Read before acting.** Inspect current guidance, memory, and original sources. Follow [First pass and feedback](#first-pass-and-feedback) for choices, corrections, and completion.
 - **Explain.** Explain material choices and intended actions step by step (principle 7), and report whether the explanation was delivered, understanding is confirmed, or a clarification is pending.
 - **Evidence.** Keep source identity, version, and inspection depth, and label evidence levels (principle 8). Report coverage gaps instead of claiming that something does not exist.
 - **Safe saves.** Reread the current revision before writing. Preserve teammates' edits and attribution and merge compatible changes. If a conflict cannot be resolved, report it with the proposed update instead of overwriting. Use an agreed writer or provider revision checks, because file synchronization is not locking. Report exactly which saves succeeded.
@@ -69,7 +77,7 @@ Every skill applies these rules. Skills state only their own additions.
 | workflow-presales | Discovery, requirements, architecture, effort, proposal, draft SoW, and handover. |
 | workflow-delivery | Architecture oversight, delivery planning, dependencies, evidence, and handover. |
 | workflow-evolve | Impact of new capabilities and changes on current work. |
-| workflow-reassess-stack | Periodic assessment of model and harness changes across the stack. |
+| workflow-reassess-stack | Periodic assessment of model and host changes, workflow friction, and user feedback. |
 
 Each host must expose the skill folders through its supported skill or plugin setup. A folder under skills/ is not registered automatically, so verify that a skill is available before relying on it. In the Codex CLI and IDE, /skills lists skills and $name mentions one; see the [Codex skill documentation](https://learn.chatgpt.com/docs/build-skills). Other hosts use their own skill discovery.
 

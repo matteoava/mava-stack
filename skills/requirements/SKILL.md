@@ -23,7 +23,7 @@ Read the applicable instructions below before acting.
 
 ## 2. Extract faithfully before interpreting
 
-- For an extraction-only request, return the statements or comments with their source locations, worded faithfully and kept separate from interpretation. Do not replace them with a proposed change list.
+- For an extraction-only request, inspect annotations and review notes as well as visible body text. Return a compact list of the requested statements or comments with the available author and location and enough surrounding context to understand each. Keep supplied follow-up inputs attributable to their own source. Add IDs for response tracking when helpful. Do not turn extraction into a change proposal or edit the source.
 - For consolidation, restate each distinct need clearly while keeping its meaning and provenance. Split genuinely different needs, and link duplicates rather than losing their sources.
 - Preserve corrections and conflicting accounts, and weigh them by authority, applicability, and evidence. A newer message alone does not amend agreed scope.
 - Leave missing rationale, thresholds, owners, dates, and identifiers unknown under the existing convention. Ask a focused question where the answer changes scope or behavior.
@@ -49,12 +49,13 @@ Use the existing schema and add only the fields this work needs. Give new requir
 
 - Prioritize gaps by their effect on scope, architecture, effort, risk, and acceptance, and group related questions into a useful discussion order. Record actual answers against the affected requirement with their source.
 - For a revision, compare with the identified baseline and mark items as new, clarified, corrected, removed, deferred, or unchanged, with the reason for each material change. Preserve approval state.
+- Record the requested behavior, the current scope decision, and technical feasibility separately. Where evidence shows a current platform limitation, state the affected version or environment, any agreed fallback and its acceptance impact, and the trigger for reconsidering deferred behavior. Preserve the difference between a feasible enhancement beyond current effort and a capability that is currently unavailable.
 - Never silently overwrite signed or issued requirements, remove an exclusion, or promote an investigation into implementation scope.
-- Trace affected requirements to the existing architecture, estimates, proposals, SoW, plans, and evaluation references, and name the alignment still needed and its owner. Recording a requirement does not update those artifacts. Route consequential scope or contract decisions to their owner.
+- Check the affected IDs and related wording throughout the edited record for stale conditions, including examples, summaries, and acceptance wording. Trace the impact to the existing architecture, estimates, proposals, SoW, plans, and evaluation references. Reconcile linked artifacts when requested and name any remaining alignment and owner. Route consequential scope or contract decisions to their owner.
 
 ## 5. Explain and produce the output
 
-- Explain the requirements and material choices step by step, showing what is known, proposed, conflicting, and undecided. Report the understanding state separately from acceptance of the requirements, and keep open clarifications visible.
+- Explain the requirements and material choices step by step, showing what is known, proposed, conflicting, and undecided. For a change-only recap, give the affected IDs and the resulting behavior where the audience uses those IDs. Give a self-contained explanation where it does not. Report the understanding state separately from acceptance of the requirements.
 - Produce a new formal document or deck through storyline: search prior work across customers and projects, choose and copy the best editable base, adapt it with minimal layout change, clean inherited facts, notes, and metadata, and validate the content and render. If no usable base exists, return the content brief and ask for a reference before producing the file.
 - For an existing artifact, start from the current human-edited version and keep its layout and contributions. Do not swap in an older or different template.
 - A structured chat answer or an authorized update to an existing working record keeps its current conventions; create no boilerplate files.

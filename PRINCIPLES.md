@@ -12,7 +12,7 @@ Report at the level needed for control: concise updates, accessible reasoning, a
 
 One-shot execution is appropriate only when the user understands, trusts, and can challenge the intended decisions and actions. An approval checkbox or a long plan does not establish this; the explanation loop in principle 7 does.
 
-While understanding develops, agents can inspect authorized sources, clarify the problem, and prepare options. Use smaller reviewable increments where understanding is incomplete. A material change to the reasoning or the action boundaries needs renewed explanation before consequential execution.
+Use the evidenced outcome and prior relevant feedback to make the first pass as complete as the agreed scope permits. While understanding develops, agents can inspect authorized sources, resolve routine details, and prepare options. Use smaller reviewable increments where understanding is incomplete. A material change to the reasoning or the action boundaries needs renewed explanation before consequential execution. ORCHESTRATE.MD defines how to apply feedback and check completion.
 
 ## 3. Design for asynchronous, distributed work
 

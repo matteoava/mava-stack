@@ -25,6 +25,7 @@ Read the applicable instructions below before acting.
 
 - Collect the plan's expected outcomes, scope, deliverables, dependencies, owners, acceptance criteria, and recorded status.
 - Inspect the corresponding artifacts and source versions, approved change records, contributor updates, shared-memory claims, and the evaluation or runtime evidence supplied by responsible contributors.
+- For document comments, response annotations, or review findings, map each actionable item to its current location, evidence, and disposition. Reopen an item only when unresolved, changed, or contradicted by later evidence.
 - Treat filenames, indexes, AI summaries, and earlier completion reports as leads until their content is inspected. Label metadata-only and inaccessible items, and record partial coverage.
 - Attach evidence identities and dates to the exact work item and artifact version. A test against an earlier configuration does not validate a later one, and an unsigned draft or customer request does not amend the baseline.
 
@@ -46,6 +47,8 @@ Run four passes:
 - **Memory to originals:** compare memory and summary claims with the plan, artifacts, corrections, and evidence. Flag stale or contradicted claims; memory never overrides approved records.
 - **Changes across the chain:** trace approved or proposed changes through requirements, architecture, effort, proposal, SoW, delivery plan, tests, and handover, showing affected versions, pending alignment, and the owner of each update.
 
+For an authorized revision, verify affected text, diagrams, tables, totals, and coverage records against the same change basis before reporting alignment. Preserve customer inputs and unaffected commitments, and distinguish coordinated edits from pending owner actions.
+
 Preserve shared work and compound-operation boundaries: one component can cover several items without counting as several completed journeys. Check integration and end-to-end evidence, not only component evidence.
 
 ## 4. Assess conflicts and consequences
@@ -60,6 +63,7 @@ Preserve shared work and compound-operation boundaries: one component can cover 
 - Start with the overall position, then explain material differences step by step with enough context to understand consequences and choices. Adapt through feedback, and report the understanding state.
 - Return the comparison basis, prioritized findings, supported progress, coverage limits, affected work, and next owners and actions or waiting triggers. A short table or explanation in chat is usually enough; do not create a matrix file or send a status broadcast automatically.
 - When persistence or correction is authorized, reuse existing shared records and save under the shared rules. Record the actual correction and its evidence, and keep baselines and historical approval intact. Use context for concise memory alignment within capture authority.
+- In a mixed review, apply the accepted items within scope and surface only the remaining decisions with their consequences. Where the user requests replies in a review surface, verify that each reply is visible there before reporting it posted.
 - Produce a formal report or deck through storyline. If no usable base exists, return the analysis and ask for a reference before producing the file.
 
 ## Completion and boundaries

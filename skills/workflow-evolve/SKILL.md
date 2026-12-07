@@ -5,7 +5,7 @@ description: Start, resume, or report on a source-backed impact assessment of ne
 
 # Evolve workflow
 
-Method version: 1.
+Method version: 2.
 
 Turn a relevant AI capability or change into an actionable assessment of existing work. Keep vendor announcements, verified behavior, architectural inference, and proposed adoption apart.
 
@@ -28,11 +28,11 @@ Keep the instance in PLAN.md or its equivalent, using the fields in [ORCHESTRATE
 
 ## Assessment loop
 
-1. **Verify the change.** Read current primary vendor documentation, release notes, specifications, or research. Record publication and availability dates, applicable versions, prerequisites, deployment limits, and links. Treat uncertain availability as a gap.
+1. **Verify the change.** Read current primary vendor documentation, release notes, specifications, or research. Record publication and availability dates, applicable versions, prerequisites, deployment limits, and links. For each affected use case, identify which parts are available as standard capabilities, require configuration or custom work, or depend on a future release. Treat uncertain availability as a gap.
 2. **Find relevant work** (search, context). Search only authorized shared team folders and permitted professional context for affected customers, initiatives, requirements, designs, assumptions, and reusable assets. Report search coverage and inaccessible locations.
 3. **Map impact** (architect). Explain how the change affects feasible designs, agent loops, tool or integration choices, context and memory, evaluation, operational responsibility, adoption, risk, effort, or user experience. Link each material impact to a source and baseline, and label architectural inference.
 4. **Compare options.** Consider retain, investigate, pilot, adopt later, or retire, as relevant. State the expected benefit, dependencies, migration effort, trade-offs, and remaining uncertainty. Never recommend a change only because a capability is new.
-5. **Define validation** (verify). Propose representative cases and measurable criteria for the affected work. Run checks only with authorized tools, access, inputs, and cost, and record actual observations separately from expected behavior. Unavailable comparisons stay untested.
+5. **Define validation** (verify). Propose representative cases and measurable criteria for the affected work. When a demonstration supports the decision, match the available example to the business journey, identify the steps it actually shows, and call out any handoff or capability that still needs validation. Run checks only with authorized tools, access, inputs, and cost, and record actual observations separately from expected behavior. Unavailable comparisons stay untested.
 6. **Recommend and route** (storyline, deslop). Produce a decision-focused impact brief and prioritized actions with owners and triggers. Route proposals that affect approved architecture, scope, effort, delivery plans, or customer commitments to their decision owner.
 7. **Retain useful outcomes** (context, reconcile). Update the authorized assessment record and link affected project records, keeping sources, versions, rationale, evidence, and open decisions. Do not mark a proposed improvement as adopted or modify a project baseline to match the recommendation.
 

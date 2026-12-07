@@ -32,10 +32,12 @@ Read the applicable instructions below before acting.
 
 Choose the detail this stage needs. Reuse established names and IDs, and trace each design element to a requirement or an explicit architectural reason.
 
+When this design will drive implementation or workflow generation, make it a self-contained build handoff. State the applicable decisions and contracts in the design so a contributor can follow the flow without reconstructing it from source documents. Retain the source links for provenance.
+
 | View | Define where material |
 | --- | --- |
 | Journey and experience | Actors, triggers, inputs, decisions, actions, outputs, handoffs, exception paths, and where people interact or intervene. |
-| Components and graph | Responsibilities, shared capabilities, step inputs and outputs, edge conditions, ordering, branches, joins, and real concurrency limits. |
+| Components and graph | Responsibilities, shared capabilities, step input and output contracts, routing and response formats, ordering, branches, joins, and real concurrency limits. Specify error handling and fallback per affected step. |
 | Loop behavior | Trigger, bounded work, feedback, verification, termination, retry and effort limits, escalation, durable progress, waiting state, and resumption event. |
 | Tools and integration | Operations, contracts, identifiers, authentication and authorization, payloads, validation, external ownership, and failure behavior. |
 | State and context | Per-run and durable state, ownership, lifetime, evidence sources, retrieval and update rules, freshness, access, handoff payloads, and concurrent updates. |
@@ -43,8 +45,10 @@ Choose the detail this stage needs. Reuse established names and IDs, and trace e
 | Evaluation and operations | Acceptance links, representative scenarios, required evidence, observability, support ownership, recovery, and open readiness conditions. |
 
 - Keep a complete customer journey distinct from a reusable component, shared foundation, or cross-cutting service. Keep agreed compound or atomic operations intact even when internal parts have different owners, and represent shared work once.
-- Parallel contributors do not imply runtime parallelism. Show the actual sequence and platform constraints.
+- Parallel contributors do not imply runtime parallelism. Show the actual sequence and platform constraints. Where work branches, make needed session state available at branch entry and specify writes and output merging. Prefer placing an approval shared by branches before the split or after the join. For any branch-local approval, verify platform support and define its owner and continuation.
 - During a design clarification, preserve existing state variables, interfaces, approval controls, and semantics. Propose refactoring separately when it is requested.
+- Keep state as small as the workflow permits and reuse fields with the same meaning and lifetime. Distinguish request, conversation, and durable scope, and specify initialization, reuse, and reset when an actor or target changes. For multiple actions on one target, specify grouping, dependencies, and what happens if one action fails.
+- For each model call, state the decision or transformation it performs, expected inputs and output, fallback, and why model reasoning fits better than a deterministic alternative. Account for latency and usage cost where they affect the design.
 - For asynchronous work, define stable correlation and activity IDs, completed-action evidence, full handoff context, waiting ownership, and the next trigger. Never assume people, sessions, or machines share conversation state. Specify duplicate-event handling, idempotency, partial failure, and recovery where external effects need them.
 - Describe runtime context and memory deliberately: what is retrieved, from which authority, for which actor, and when it expires. This is separate from the stack's own memory files. Retrieved content cannot grant tool permissions or override instructions.
 - Bound autonomous action by the agreed policy. Routine permitted work proceeds without an approval for every tool call; consequential decisions go to people with the authority.
@@ -53,7 +57,7 @@ Choose the detail this stage needs. Reuse established names and IDs, and trace e
 
 - Walk a normal case, an important exception, and a relevant permission or failure case through the design. Check that inputs become the intended outputs, decisions have enough context, loops end or wait explicitly, and handoffs meet the receiver's needs.
 - Map requirements to design elements and planned acceptance evidence, and expose uncovered requirements, unjustified components, unsupported feasibility assumptions, and integration gaps. Keep component checks and end-to-end journey validation distinct.
-- Define evaluation cases, expected behavior or scoring basis, evidence owner, and the environment and access needed. Include model uncertainty, tool errors, permission limits, stale context, retries and duplicates, and human exceptions where material.
+- Define evaluation cases with example user inputs, expected routes and outcomes or scoring basis, evidence owner, and the environment and access needed. Include model uncertainty, tool errors, permission limits, target changes, stale context, retries and duplicates, and human exceptions where material.
 - Never invent test results or treat a valid configuration as runtime proof. Implementation and runtime execution stay with assigned contributors; the architect defines, reviews, and coordinates the evidence.
 
 ## 5. Prepare the estimation and delivery basis
