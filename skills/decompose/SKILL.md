@@ -33,6 +33,8 @@ Read the applicable instructions below before acting.
 
 Combine lenses only when that helps. Start from the business outcome, explain why the chosen split suits this audience, and reuse meaningful existing names and levels rather than imposing a fixed hierarchy.
 
+For a use case the user needs to explain or demonstrate, start with one concrete instance in plain language. Show who encounters the situation, what they need, what happens next, and where a rule or person changes the outcome. Define unfamiliar terms at first use. When asked how two cases differ, compare their triggers, actions, and outcomes against the same example, and say whether the difference warrants treating them as separate cases.
+
 ## 3. Preserve meaning while splitting
 
 Split where a separate decision, deliverable, responsibility, interface, or verification makes the work easier to understand or coordinate. Make exclusions visible.

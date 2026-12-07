@@ -8,7 +8,7 @@ mava-stack uses three memory stores, each with one purpose.
 | Private long-term memory | `memory/LONG_TERM_MEMORY.md` in the private working stack | Concise, durable professional learning and pointers to shared records, grouped by customer or initiative. |
 | Host-native memory | Managed by each host | Recall hints under the user's host memory controls. |
 
-The public copy of `LONG_TERM_MEMORY.md` is exactly zero bytes and must stay that way. The private copy also stays empty, with no headings, examples, or imported history, until personal capture is explicitly authorized.
+Every public memory data file, including `LONG_TERM_MEMORY.md`, is exactly zero bytes. Exclude all retained information, even harmless facts, headings, examples, and history. This applies to memory payloads, not the populated instructions in this README or `dreaming-lw.md`. Prepare empty public copies without clearing private or host-managed memory. The private long-term copy stays empty until personal capture is explicitly authorized.
 
 This version has no other memory files, indexes, customer subfolders, or databases.
 
@@ -56,7 +56,7 @@ References: [AGENTS.md format](https://agents.md/), [Claude Code memory](https:/
 
 ## Verification
 
-- The distributed `LONG_TERM_MEMORY.md` has exactly zero bytes.
+- Every distributed memory data file has exactly zero bytes; memory guidance and procedures remain populated.
 - Operational knowledge stays out of public release candidates.
 - Each retained customer or initiative section points to the correct shared records.
 - Corrections preserve approved baselines and their supporting evidence.

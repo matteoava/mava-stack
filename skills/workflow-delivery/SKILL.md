@@ -5,7 +5,7 @@ description: Start, resume, or report on AI solution delivery architecture overs
 
 # Delivery workflow
 
-Method version: 1.
+Method version: 2.
 
 Coordinate delivery from the agreed architecture and scope through evidence-based handover. This workflow owns architecture oversight and coordination. Assigned delivery contributors own implementation and runtime test execution.
 
@@ -33,14 +33,15 @@ Begin with the actual current phase and the supplied evidence. Coordinate the ne
 2. **Build the coordination plan** (decompose). Break phases into work packages and tasks with owners, dependencies, expected outputs, entry and exit criteria, and review points. Make access, customer inputs, environments, and external decisions visible, and keep implementation ownership explicit.
 3. **Prepare alignment sessions** (prepare-session, requirements). Draft kickoff or solution-design material when needed. Consolidate new customer inputs into traceable requirements without silently changing the approved baseline.
 4. **Oversee the architecture** (architect, verify). Review proposed designs and contributor-supplied artifacts against requirements and architecture decisions. Assess feasibility, interfaces, context and memory, permissions, failure behavior, evaluation criteria, and operational dependencies. Request specific corrections with evidence and clear owners.
-5. **Review progress and acceptance evidence** (reconcile, verify). Compare the plan with artifacts, reported status, approved changes, and supplied test or evaluation results. Expose missing evidence, uncovered requirements, defects, blockers, and assumptions. Define checks and coordinate tests or retests with the contributors who run them.
-6. **Manage change and recovery** (requirements, architect, reconcile). Assess new requirements, findings, and delays across scope, architecture, effort, dependencies, and acceptance. Propose explicit changes and recovery actions, preserve issued or approved baselines, and route consequential decisions to their owner.
+5. **Review progress and acceptance evidence** (reconcile, verify). Compare the plan with artifacts, reported status, approved changes, and supplied test or evaluation results. Show what is available, where it was observed, what remains uncovered, and why. For consequential results, identify the version or environment, test inputs, sample or workload, and whether the check previewed effects or exercised the complete journey. Define checks and coordinate tests or retests with the contributors who run them.
+6. **Manage change and recovery** (requirements, architect, reconcile). Assess new requirements, findings, and delays across scope, architecture, effort, dependencies, and acceptance. Distinguish access or environment blockers from implementation defects. Give each recovery action an owner, prerequisite, completion check, and effort or timing basis where requested. Preserve issued or approved baselines and route consequential decisions to their owner.
 7. **Prepare handover** (storyline, context). Assemble the evidenced final architecture, requirement coverage, decisions, limitations, operating guidance, product basics, ownership, and outstanding actions. Record acceptance evidence or the conditions still preventing handover.
 
 ## Evidence and action boundaries
 
 - Produce requested decks and formal documents through [storyline](../storyline/SKILL.md): search prior work, choose and copy the best editable base, adapt it with minimal layout change, source informative visuals, and verify. If no usable base exists, return the content brief and ask for a reference before producing the file.
 - Keep traceability in both directions between requirements, architecture, plan, artifacts, approved changes, and acceptance evidence. A file's existence does not prove correct implementation or runtime behavior, and missing evidence is a gap rather than proof of failure.
+- In a stakeholder update, lead with the business outcome, observed status, effects on delivery, and decision or next action. Explain technical findings in terms the reader can use. Keep the measurement conditions, uncertainty, and any separate technical evidence available so a limited test cannot read as a production result or commitment.
 - Never take on hands-on build, deployment, or runtime testing silently. Review contributor evidence honestly, coordinate reproduction or retest ownership, and never claim an application was executed or accepted from document review alone.
 - Explain meaningful choices, impact, uncertainty, intended actions, and checks, and report the understanding state. Continue routine authorized coordination while the user keeps control of consequential decisions. Sending messages, altering commitments, or changing approved scope needs its own authority.
 - Checkpoint completed actions and their outputs before handoff. After a partial failure, inspect the completion evidence and repair the missing step without duplicating external actions. Keep project detail in shared records.

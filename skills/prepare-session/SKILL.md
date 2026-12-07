@@ -19,7 +19,8 @@ Read the applicable instructions below before acting.
 - Read the local AGENTS.md, shared MEMORY.md, existing plan, relevant requirements, agreed scope, architecture, and prior session records. Use authorized folder and communication sources, and report missing access or attachments instead of guessing their contents.
 - Identify the session type, objective, audience and domain familiarity, participants and decision roles, expected outputs, and duration.
 - Preserve the existing activity and phase. Do not repeat a completed kickoff or reopen an agreed decision without a reason.
-- Ask only about gaps that remain after inspection. Explain the proposed flow and refine it through feedback.
+- For a session covering existing capabilities and customer tailoring, establish what the capability supports and how the customer's process works today before shaping the flow. Turn discrepancies into questions or options for the session.
+- Bring a complete proposed flow and group the remaining questions by the decision they affect. Where the user asks to review content before production, show the proposed material and its reusable sources together so they can decide in one pass.
 
 ## 2. Match the session to its purpose
 
@@ -31,12 +32,14 @@ Read the applicable instructions below before acting.
 
 - Explain product basics only to the depth this audience needs. Distinguish documented capability, inspected configuration, runtime observation, proposed extension, and unknown behavior, and verify changing product facts against current primary sources.
 - Explain the whole customer journey before detailed components. A reusable component is not the full journey, and a conceptual demo is not proof of runtime behavior.
+- For a walkthrough or demo, say in plain language who starts, what they see and do, what the system contributes, where a person takes over, and how the case ends. State what the demo actually shows and what the audience must imagine or validate. Merge cases that illustrate the same decision unless their different paths matter.
+- Find relevant authorized demo assets while preparing the flow. When playback during the session matters, identify the exact segment, test it through the intended delivery route, and prepare the requested fallback for unavailable access or connectivity.
 
 ## 3. Build the discussion flow
 
 Open with the purpose and the decision or learning needed. Recap only the relevant current basis, walk through the process or solution, explore the important questions, and close with decisions, open items, owners, and next inputs.
 
-Use the known duration for realistic time boxes. If the duration is unknown, mark the timing as proposed. Keep facilitator notes separate from audience-facing content where that helps.
+Use the known duration for realistic time boxes, including any separately agreed Q&A. If the duration is unknown, mark the timing as proposed. For a mixed audience, lead with the business outcome and place technical questions where they affect the discussion. Keep facilitator notes separate from audience-facing content where that helps.
 
 For each important discussion point, define:
 

@@ -27,6 +27,7 @@ Combine operations when the request calls for it.
 
 - Read the local AGENTS.md, the canonical MEMORY.md it references, and existing activity records. Use the working profile for configured sources and authority, and do not repeat environment setup.
 - Establish the objective, audience, decision, activity ID, current phase, and intended output.
+- When resuming, resolve shorthand such as "that version" or "the final shortlist" against the latest explicit decision and the matching artifact. Keep issued decisions, temporary review copies, and live state distinct.
 - When one message discusses several initiatives, keep their facts, owners, priorities, and memories separate.
 - If the folder is not bootstrapped, brief from available evidence, name the missing setup, and route bootstrap to initialize-stack. Never create a new record set silently.
 
@@ -43,6 +44,7 @@ Combine operations when the request calls for it.
 ## 3. Build a faithful current view
 
 - Keep source statements, interpretation, assumptions, proposals, authorized decisions, and observed outcomes apart. When extracting feedback, record what was said before interpreting it.
+- Read a correction with the original request or selection and the artifact it refers to. Carry forward only what still applies after later clarifications, explicit reversals, or a correction sent to the wrong activity. Keep approved fixes, deferred decisions, and actual saves distinct.
 - Keep source roles clear. Approved scope is a baseline, a session deck frames a discussion, notes and summaries report it, and another customer's artifact only illustrates structure; never import its facts.
 - For each meaningful change, identify the affected scope, phase, requirement, decision, artifact version, owner, or dependency, and its actual disposition: proposed, agreed, under investigation, backlog, excluded, or completed only where supported.
 - Resolve conflicts by authority, applicability, and evidence, not recency. Leave unknown rationale or ownership explicit.
@@ -78,7 +80,7 @@ Return a context pack sized to the next task:
 
 - **Current basis:** objective, audience, phase, and the relevant approved baselines and artifact versions.
 - **What changed:** supported findings, interpretations, conflicts, and affected downstream work.
-- **Next checkpoint:** the action or waiting input, its owner, and the event that resumes it. Keep unknown owners or dates explicit.
+- **Next checkpoint:** the action or waiting input, its owner, the event that resumes it, and any work that can continue in parallel. Keep unknown owners or dates explicit.
 - **Evidence and coverage:** usable source references, freshness, inspection limits, and open questions.
 - **Saved changes:** the records actually updated, or confirmation that the brief was read-only, including any partial-save gaps.
 

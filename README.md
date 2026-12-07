@@ -33,7 +33,8 @@ mava-stack/
     ├── storyline/SKILL.md
     ├── verify/SKILL.md
     ├── reconcile/SKILL.md
-    └── deslop/SKILL.md
+    ├── deslop/SKILL.md
+    └── rewrite/SKILL.md
 ~~~
 
 - **PRINCIPLES.md** defines the shared behavior.
@@ -45,6 +46,8 @@ mava-stack/
 ## How it works
 
 **You stay informed and in control.** Agents explain meaningful choices and actions step by step, iterate on your feedback, and tell you whether understanding is confirmed or a clarification is still pending. Routine work you already understand proceeds without repeated approval.
+
+**The first pass uses relevant feedback.** Agents start from the current source material and applicable working preferences, bring related decisions together, and verify the requested outputs before handing them back. When you correct something, they apply it to the affected work within the agreed scope. [First pass and feedback](ORCHESTRATE.MD#first-pass-and-feedback)
 
 **Work is a resumable activity.** Each customer activity, such as a presales opportunity, is set up once. Its state (stage, owners, baselines, completed actions, waits, and next trigger) lives in the shared team folder, so any teammate, session, or machine can pick it up without resetting progress.
 
@@ -72,6 +75,7 @@ mava-stack/
 | verify | Check a claim, calculation, artifact, or reported result before relying on it. | Supported, contradicted, or insufficient-evidence findings with independent checks and explicit limits. |
 | reconcile | Compare the plan with artifacts, memory, and approved changes. | A two-way alignment view with gaps, unplanned work, stale memory, affected versions, and next owners. |
 | deslop | Improve AI-generated or overworked material before it reaches a reader. | Clearer writing that keeps the facts, qualifications, scope, and useful detail. |
+| rewrite | Ask to write a supplied email draft better. | One polished email in the draft's language, ready to copy. |
 
 ## Workflows
 
@@ -82,7 +86,7 @@ A workflow is a recurring process with stages, owners, feedback, and waiting sta
 | `workflow-presales` | Develop an opportunity from discovery to delivery handover. | Aligned requirements, architecture, versioned estimates, proposal, draft SoW, and handover evidence. |
 | `workflow-delivery` | Coordinate delivery from agreed scope and architecture. | Phased plans, architecture decisions, evidence reviews, change alignment, and handover. |
 | `workflow-evolve` | Assess what a new capability or product change means for existing work. | A source-backed impact analysis with affected work, options, and recommended actions. |
-| `workflow-reassess-stack` | Review model and harness changes across the stack. | A capability assessment, representative comparisons where possible, regressions, and proposed improvements. |
+| `workflow-reassess-stack` | Review model and host changes, workflow friction, or user feedback. | A capability assessment, representative comparisons where possible, regressions, and proposed improvements. |
 
 ## Decks and documents
 

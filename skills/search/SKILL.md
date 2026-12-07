@@ -20,6 +20,7 @@ Read the applicable instructions below before acting.
 - Establish the need, audience, intended use, artifact types, and breadth. Finding analytics discovery decks is different from proving those sessions happened or finding an approved template.
 - A reference in memory or guidance is a lead, not permission to open another initiative. Ask only about scope or meaning that would materially change the search.
 - Derive search terms from the topic, business outcome, process, product or capability aliases, session type, customer or initiative identifiers, and relevant dates.
+- Try identifiers and version names supplied by the user exactly, then search meaningful partial names and aliases. For a known email attachment or chat decision, use available sender, subject, thread, date, and filename clues before asking the user to retrieve it.
 - Start narrow and widen within the authorized scope when results are weak. Never scan unrelated personal folders or switch accounts or providers silently.
 
 ## 2. Discover candidates
@@ -27,6 +28,7 @@ Read the applicable instructions below before acting.
 - Search folder listings, existing indexes, filenames, and document content with the host's supported tools. Match the business purpose as well as the wording.
 - Follow pointers from existing context to original resources. Search the selected email or team discussions when they can locate an attachment, a session, an owner, or a better version.
 - Treat snippets, metadata, AI summaries, and host recall as leads. Open promising originals with format-aware readers, and inspect the relevant slides, sections, sheets, comments, or notes. Say when content or an attachment cannot be read.
+- For a newly published item or a recently changed permission, rerun the focused query against the currently authorized source or refreshed registry when possible. Check presence in the active tool or user view when the question is whether it is available there. A stale list or an empty broad query gives limited evidence.
 - Stay read-only: no new index or catalog, no indexing backend, no channel joins, no access requests, and no monitoring.
 - Record the roots, sources, query variants, date filters, pagination, and access limits actually used. An unavailable location or partial search is a coverage gap, not a negative finding.
 
